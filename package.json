@@ -55,7 +55,7 @@
     "*": "secretlint"
   },
   "devDependencies": {
-    "@commitlint/cli": "19.8.1",
+    "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "19.8.1",
     "@cyclonedx/cdxgen": "12.8.5",
     "@eslint/js": "10.0.1",
