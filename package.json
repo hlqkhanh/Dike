@@ -67,7 +67,7 @@
     "husky": "9.1.7",
     "lint-staged": "16.1.6",
     "prettier": "3.6.2",
-    "secretlint": "11.2.4",
+    "secretlint": "14.1.0",
     "typescript": "5.9.2",
     "typescript-eslint": "8.71.0",
     "vite": "8.3.2"
